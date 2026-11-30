@@ -1,4 +1,4 @@
-### Footprint positions - created on 2026-05-22T20:50:42 ###
+### Footprint positions - created on 2026-11-30T19:46:46 ###
 ### Printed by KiCad version 10.0.3
 ## Unit = mm, Angle = deg.
 ## Side : All
@@ -140,18 +140,18 @@ CN1       Leafony_Bus                 CN_F29_B29                               3
 CN1       Leafony_Bus                 CN_F29_B29                              101.4750  -110.0750   90.0000  top
 CN1       Leafony_Bus                 CN_F29_B29                               57.4750   -81.0750   90.0000  top
 CN1       Leafony_Bus                 CN_F29_B29                               57.4750   -52.0750   90.0000  top
-D1        Red_LED                     LED_0603_1608Metric                      41.2853   -66.0549    0.0000  top
-D1        Red_LED                     LED_0603_1608Metric                     107.2853   -66.0549    0.0000  top
-D1        Red_LED                     LED_0603_1608Metric                      63.2853   -66.0549    0.0000  top
-D1        Red_LED                     LED_0603_1608Metric                      63.2853   -95.0549    0.0000  top
-D1        Red_LED                     LED_0603_1608Metric                     107.2853   -95.0549    0.0000  top
-D1        Red_LED                     LED_0603_1608Metric                      41.2853   -37.0549    0.0000  top
-D1        Red_LED                     LED_0603_1608Metric                      85.2853   -37.0549    0.0000  top
-D1        Red_LED                     LED_0603_1608Metric                      63.2853   -37.0549    0.0000  top
-D1        Red_LED                     LED_0603_1608Metric                      85.2853   -66.0549    0.0000  top
-D1        Red_LED                     LED_0603_1608Metric                      41.2853   -95.0549    0.0000  top
-D1        Red_LED                     LED_0603_1608Metric                     107.2853   -37.0549    0.0000  top
-D1        Red_LED                     LED_0603_1608Metric                      85.2853   -95.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                      41.2853   -66.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                     107.2853   -66.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                      63.2853   -66.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                      63.2853   -95.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                     107.2853   -95.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                      41.2853   -37.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                      85.2853   -37.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                      63.2853   -37.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                      85.2853   -66.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                      41.2853   -95.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                     107.2853   -37.0549    0.0000  top
+D1        Orange_LED                  LED_0603_1608Metric                      85.2853   -95.0549    0.0000  top
 FB1       600_Ohms_@_100_MHz          L_0805_2012Metric                        64.2500   -68.7000  180.0000  top
 FB1       600_Ohms_@_100_MHz          L_0805_2012Metric                        42.2500   -97.7000  180.0000  top
 FB1       600_Ohms_@_100_MHz          L_0805_2012Metric                        86.2500   -97.7000  180.0000  top
@@ -200,18 +200,18 @@ R1        10k(J)                      R_0402_1005Metric                        8
 R1        10k(J)                      R_0402_1005Metric                        82.8500   -96.0000    0.0000  top
 R1        10k(J)                      R_0402_1005Metric                        38.8500   -67.0000    0.0000  top
 R1        10k(J)                      R_0402_1005Metric                        60.8500   -96.0000    0.0000  top
-R2        270R(J)                     R_0402_1005Metric                        38.8500   -66.0000  180.0000  top
-R2        270R(J)                     R_0402_1005Metric                        82.8500   -37.0000  180.0000  top
-R2        270R(J)                     R_0402_1005Metric                        82.8500   -66.0000  180.0000  top
-R2        270R(J)                     R_0402_1005Metric                        60.8500   -37.0000  180.0000  top
-R2        270R(J)                     R_0402_1005Metric                        38.8500   -95.0000  180.0000  top
-R2        270R(J)                     R_0402_1005Metric                       104.8500   -37.0000  180.0000  top
-R2        270R(J)                     R_0402_1005Metric                        82.8500   -95.0000  180.0000  top
-R2        270R(J)                     R_0402_1005Metric                        38.8500   -37.0000  180.0000  top
-R2        270R(J)                     R_0402_1005Metric                       104.8500   -95.0000  180.0000  top
-R2        270R(J)                     R_0402_1005Metric                        60.8500   -95.0000  180.0000  top
-R2        270R(J)                     R_0402_1005Metric                        60.8500   -66.0000  180.0000  top
-R2        270R(J)                     R_0402_1005Metric                       104.8500   -66.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                        38.8500   -66.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                        82.8500   -37.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                        82.8500   -66.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                        60.8500   -37.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                        38.8500   -95.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                       104.8500   -37.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                        82.8500   -95.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                        38.8500   -37.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                       104.8500   -95.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                        60.8500   -95.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                        60.8500   -66.0000  180.0000  top
+R2        1.8kΩ(J)                    R_0402_1005Metric                       104.8500   -66.0000  180.0000  top
 R3        5.1k(J)                     R_0402_1005Metric                        43.5000   -74.8000    0.0000  top
 R3        5.1k(J)                     R_0402_1005Metric                        87.5000  -103.8000    0.0000  top
 R3        5.1k(J)                     R_0402_1005Metric                       109.5000   -74.8000    0.0000  top

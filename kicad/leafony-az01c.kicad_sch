@@ -9065,7 +9065,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "270R(J)"
+		(property "Value" "1.8kΩ(J)"
 			(at 140.9701 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9098,7 +9098,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 270 OHM 5% 1/16W 0402"
+		(property "Description" "RES 1.8K OHM 5% 1/16W 0402"
 			(at 142.24 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9109,7 +9109,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402JR-07270RL"
+		(property "MPN" "RC0402JR-071K8L"
 			(at 142.24 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9121,6 +9121,17 @@
 			)
 		)
 		(property "MANUFACTURER" "YAGEO"
+			(at 142.24 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PRICE" "JPY 1.45/pc (DigiKey, qty 100)"
 			(at 142.24 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10380,7 +10391,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Red LED"
+		(property "Value" "Orange LED"
 			(at 147.828 106.172 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10402,7 +10413,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rohm.com/products/led/chip-leds-mono-color-type/standard/sml-d14vw_a_-product"
+		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/SPEC/APT1608SECK.pdf"
 			(at 148.59 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -10413,7 +10424,7 @@
 				)
 			)
 		)
-		(property "Description" "LED RED CLEAR CHIP 0603"
+		(property "Description" "LED ORANGE CLEAR CHIP SMD"
 			(at 148.59 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10435,7 +10446,7 @@
 				)
 			)
 		)
-		(property "MPN" "SML-D14VWT86AAS"
+		(property "MPN" "APT1608SECK"
 			(at 148.59 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -10446,7 +10457,18 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "ROHM"
+		(property "MANUFACTURER" "Kingbright"
+			(at 148.59 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PRICE" "JPY 15.78/pc (DigiKey, qty 100)"
 			(at 148.59 104.14 90)
 			(hide yes)
 			(show_name no)
