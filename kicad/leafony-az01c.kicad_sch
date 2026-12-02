@@ -8319,7 +8319,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm"
+		(property "Footprint" "Leafony:FT234XD"
 			(at 124.46 116.332 0)
 			(hide yes)
 			(show_name no)

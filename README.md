@@ -1,5 +1,9 @@
 # Leafony AZ01C USB-C シリアル変換リーフ
 
+| 表面 | 裏面 |
+| :---: | :---: |
+| ![AZ01C 基板の表面](output/top.png) | ![AZ01C 基板の裏面](output/bottom.png) |
+
 ## 概要
 
 Leafony AZ01C は、Leafony Bus 向けの USB-C to UART リーフである。USB 接続時は FT234XD による USB-UART 変換と、USB VBUS から生成した 3.3V 電源を Leafony Bus へ供給する。
@@ -153,6 +157,16 @@ FT234XD の CBUS0 を FT_PROG で `TX&RXLED#` に設定し、LED1 を TX/RX 共�
 | J1 | CX90M-16P | USB Type-C レセプタクル |
 | L1 | 0.47uH | TPS6282533 用インダクタ |
 | FB1 | 600Ω @ 100MHz | VBUS 入力ノイズ抑制 |
+
+## KiCad での3D表示
+
+KiCad 10 の標準3Dモデルライブラリをインストールし、リポジトリ直下で USB-C コネクタと電源ICのモデルを取得する。
+
+```sh
+python3 scripts/fetch-3d-models.py
+```
+
+`kicad/leafony-az01c.kicad_pcb` を開き、3Dビューアーで確認する。USB-C コネクタが見えない場合は、スルーホール部品の表示を有効にする。
 
 ## ソフトウェア
 

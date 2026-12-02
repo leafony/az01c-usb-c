@@ -8174,11 +8174,11 @@
 			)
 		)
 	)
-	(footprint "Package_DFN_QFN:WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm"
+	(footprint "Leafony:FT234XD"
 		(layer "F.Cu")
 		(uuid "fde882cf-3dab-43c9-84b9-bff43e27c34e")
 		(at 37.05 32.575 180)
-		(descr "WDFN, 12 Pin (https://www.diodes.com/assets/Datasheets/PAM2306.pdf), generated with kicad-footprint-generator ipc_noLead_generator.py")
+		(descr "FTDI FT234XD, 12-pin DFN, 3x3 mm, 0.45 mm pitch (https://ftdichip.com/wp-content/uploads/2024/05/DS_FT234XD.pdf)")
 		(tags "WDFN NoLead")
 		(property "Reference" "U3"
 			(at 0 -2.45 0)
@@ -8641,7 +8641,7 @@
 			(uuid "1bd78877-f806-44e7-bbc3-6eb8f8cdf123")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)

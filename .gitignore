@@ -31,7 +31,13 @@ fp-info-cache
 # osx
 .DS_Store
 
-# Keep the generated PDFs; ignore temporary export files.
+# Keep the generated PDFs and board renders; ignore temporary export files.
 /output/*
 !/output/schematic.pdf
 !/output/layout.pdf
+!/output/top.png
+!/output/bottom.png
+
+# Vendor models installed by scripts/fetch-3d-models.py.
+/kicad/lib/3dmodels/CX90M-16P.step
+/kicad/lib/3dmodels/DMQ0006A.stp

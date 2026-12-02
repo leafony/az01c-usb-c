@@ -13,6 +13,6 @@
 "R3,R4","5.1k(J)","https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L","Resistor_SMD:R_0402_1005Metric","2","","YAGEO","RC0402JR-075K1L"
 "U1","TS3A4741DCNR","https://www.ti.com/lit/gpn/ts3a4741","Package_TO_SOT_SMD:SOT-23-8","1","","Texas Instruments","TS3A4741DCNR"
 "U2","USBLC6-2P6","https://www.st.com/resource/en/datasheet/usblc6-2.pdf","Package_TO_SOT_SMD:SOT-666","1","","STMicroelectronics","USBLC6-2P6"
-"U3","FT234XD","https://ftdichip.com/wp-content/uploads/2024/05/DS_FT234XD.pdf","Package_DFN_QFN:WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm","1","","FTDI","FT234XD-T"
+"U3","FT234XD","https://ftdichip.com/wp-content/uploads/2024/05/DS_FT234XD.pdf","Leafony:FT234XD","1","","FTDI","FT234XD-T"
 "U4","TPS6282533DMQR","https://www.ti.com/lit/gpn/tps62825","Leafony:DMQ0006A","1","","Texas Instruments","TPS6282533DMQR"
 "U5","MAX40200AUK+T","https://datasheets.maximintegrated.com/en/ds/MAX40200.pdf","Package_TO_SOT_SMD:SOT-23-5","1","","Analog Devices Inc./Maxim Integrated","MAX40200AUK+T"

@@ -7087,7 +7087,7 @@
 			(uuid "a0bfb08b-ad6a-4178-bec9-82865209b256")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
@@ -8835,7 +8835,7 @@
 			(uuid "a01aa697-f1da-4e08-b599-ce02fe71d43f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10721,7 +10721,7 @@
 			(uuid "5b306921-3b60-4816-a3aa-962994df0825")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18175,7 +18175,7 @@
 			(uuid "13ede0af-1ad1-464c-bb7c-cac1e614d3c0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
@@ -19914,7 +19914,7 @@
 			(uuid "cc251299-120a-4670-874c-ef58fde26de5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
@@ -22141,7 +22141,7 @@
 			(uuid "b75cd331-5fc3-4007-843b-fb36d2a96458")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
@@ -26822,7 +26822,7 @@
 			(uuid "9ccf9822-f3c1-41d0-8683-c6fb9bf1b4ac")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28076,7 +28076,7 @@
 			(uuid "d0b615ef-b7fb-493f-863d-d67f664ca917")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29518,7 +29518,7 @@
 			(uuid "56aeb1b7-28c8-4247-972e-ad4b5ad83654")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31138,7 +31138,7 @@
 			(uuid "0960b714-01b8-4c55-a6d4-3dc74c31e2d1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31891,7 +31891,7 @@
 			(uuid "5e6863b4-2bc3-40d3-89cd-d30b88e29d69")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
@@ -32867,7 +32867,7 @@
 			(uuid "329ea07c-0f76-4fea-a784-51d3443c82ef")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36941,7 +36941,7 @@
 			(uuid "75c9a83f-7087-47f8-9fd8-629211af1d84")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
@@ -37413,7 +37413,7 @@
 			(uuid "5d271b40-8137-4b29-9faf-f10e71461bf8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38536,7 +38536,7 @@
 			(uuid "9241559f-9899-45f0-92f5-0d48217e8a8b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42373,7 +42373,7 @@
 			(uuid "cd1d6415-d823-4f3a-9618-732f79ee1af8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42899,7 +42899,7 @@
 			(uuid "4e6f054c-8029-426a-be94-7e169fd79dbb")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
@@ -43598,7 +43598,7 @@
 			(uuid "4eb8c725-be40-4a90-a67a-23765f4316fe")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -46598,7 +46598,7 @@
 			(uuid "134fdea7-67af-423c-b20d-61cd1a3860e2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
@@ -47915,7 +47915,7 @@
 			(uuid "6333ffed-0cbf-4dac-800a-b2c6eba66935")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
@@ -49321,7 +49321,7 @@
 			(uuid "318f9570-4abf-45f9-8437-e663a36e96c4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -52376,7 +52376,7 @@
 			(uuid "8bebb877-0bb6-4e04-ad58-d67878f64557")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -54392,7 +54392,7 @@
 			(uuid "f89171dc-d4b1-4563-8d86-fa03f852f6d9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -55257,7 +55257,7 @@
 			(uuid "d79aac6d-34f3-450e-8b67-79c0a1585589")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -56499,7 +56499,7 @@
 			(uuid "913eb9a3-8b1f-45bc-a238-faa7aa99bc31")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -63382,7 +63382,7 @@
 			(uuid "96e069ee-b308-4485-9983-2fd17614d20a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -67765,7 +67765,7 @@
 			(uuid "a9b0c0a9-c505-4cd0-9628-7c4929409a69")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -72318,7 +72318,7 @@
 			(uuid "d34e092c-39c8-47b5-9275-165a8d60ef3a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -78284,7 +78284,7 @@
 			(uuid "cdc25bc1-59e7-4939-b61c-bc286f3de8a6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -78810,7 +78810,7 @@
 			(uuid "b6171078-4a14-4d8b-b8a5-91b1b31422cb")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
@@ -82199,7 +82199,7 @@
 			(uuid "d5313130-e59e-41ee-ad13-979730b128dd")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/DMQ0006A.stp"
+		(model "${KIPRJMOD}/../lib/3dmodels/DMQ0006A.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -85129,7 +85129,7 @@
 			(uuid "78f56265-e0e9-484d-b594-33dd2078b94d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
@@ -88905,7 +88905,7 @@
 			(uuid "774ec39a-d3f5-4ef8-948a-3ee0d3522f58")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -89931,7 +89931,7 @@
 			(uuid "2d9ccc0c-752b-4b2c-ab2d-2ccd6615ab23")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -96567,7 +96567,7 @@
 			(uuid "9a95d834-9dd7-4f8f-93ab-c2e1e2cc1ecc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/FT234XD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -100730,7 +100730,7 @@
 			(uuid "91ec990e-d08c-468a-8cb7-10ebe62516cc")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/3dmodels/CX90M-16P.step"
+		(model "${KIPRJMOD}/../lib/3dmodels/CX90M-16P.step"
 			(offset
 				(xyz 0 2 -1.2)
 			)
