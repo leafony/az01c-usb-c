@@ -7406,6 +7406,17 @@
 			(uuid "61cb1888-f303-4b9f-9cba-dc939bb630e9")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Inductor_SMD:L_0805_2012Metric"
 		(layer "F.Cu")

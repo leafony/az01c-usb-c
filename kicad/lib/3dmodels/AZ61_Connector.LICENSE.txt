@@ -1,0 +1,12 @@
+AZ61_Connector.step
+Leafony — AZ61 Connector
+https://docs.leafony.com/leaf/others/az61/
+
+提供元: Leafony / HW-Design-Files
+https://github.com/Leafony/HW-Design-Files/blob/master/AZ61_Connector/AZ61_Connector_3D.zip
+
+ライセンス: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://github.com/Leafony/HW-Design-Files/blob/master/README.md
+https://creativecommons.org/licenses/by/4.0/
+
+公式の AZ61_Connector.STEP に、同梱の AZ61_Connector.IGS の部品色を適用しました。

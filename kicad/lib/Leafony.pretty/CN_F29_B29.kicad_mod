@@ -1117,4 +1117,15 @@
 		(uuid "e0b0947e-ec91-4d8a-8663-5a112b0a8541")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/3dmodels/AZ61_Connector.step"
+		(offset
+			(xyz -5.425 3.975 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
 )
