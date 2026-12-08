@@ -37,6 +37,7 @@ fp-info-cache
 !/output/layout.pdf
 !/output/top.png
 !/output/bottom.png
+!/output/board.glb
 
 # Vendor models installed by scripts/fetch-3d-models.py.
 /kicad/lib/3dmodels/CX90M-16P.step
